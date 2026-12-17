@@ -2,7 +2,11 @@
 
 ## Project Overview
 
-An end-to-end banking data analytics project designed to analyse customer demographics, account balances, transaction patterns, branch performance and payment preferences using PostgreSQL and Power BI.
+An end-to-end banking data analytics project designed to analyse customer demographics, account balances, transaction patterns, branch performance and payment 
+preferences using PostgreSQL and Power BI.
+
+## Dashboard Preview
+![Banking Analytics Dashboard](dashboard.png)
 
 ## Tools & Technologies
 
