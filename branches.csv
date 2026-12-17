@@ -1,0 +1,21 @@
+branch_id,branch_name,city,state
+101,Kalyan Branch,Kalyan,Maharashtra
+102,Mumbai Branch,Mumbai,Maharashtra
+103,Pune Branch,Pune,Maharashtra
+104,Thane Branch,Thane,Maharashtra
+105,Nagpur Branch,Nagpur,Maharashtra
+106,Delhi Branch,Delhi,Delhi
+107,Surat Branch,Surat,Gujarat
+108,Ahmedabad Branch,Ahmedabad,Gujarat
+109,Bangalore Branch,Bangalore,Karnataka
+110,Hyderabad Branch,Hyderabad,Telangana
+111,Chennai Branch,Chennai,Tamil Nadu
+112,Kolkata Branch,Kolkata,West Bengal
+113,Jaipur Branch,Jaipur,Rajasthan
+114,Lucknow Branch,Lucknow,Uttar Pradesh
+115,Indore Branch,Indore,Madhya Pradesh
+116,Patna Branch,Patna,Bihar
+117,Kochi Branch,Kochi,Kerala
+118,Nashik Branch,Nashik,Maharashtra
+119,Bhopal Branch,Bhopal,Madhya Pradesh
+120,Chandigarh Branch,Chandigarh,Chandigarh
