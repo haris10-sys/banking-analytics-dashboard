@@ -95,12 +95,17 @@ The project uses a synthetic banking dataset containing 36,020 records across fo
 - Business Intelligence
 - Analytical Thinking
 
+
 ## Project Files
 
-- database_schema.sql — Database structure
-- banking_analysis.sql — SQL analysis queries
-- Banking_Analytics_Dashboard.pbix — Interactive Power BI dashboard
-- datasets/ — CSV datasets
+- [database_schema.sql](database_schema.sql) — Database structure
+- [banking_analysis.sql](banking_analysis.sql) — SQL analysis queries
+- [Banking_Analytics_Dashboard.pbix](Banking_Analytics_Dashboard.pbix) — Interactive Power BI dashboard
+- [customers.csv](customers.csv) — Customer dataset
+- [branches.csv](branches.csv) — Branch dataset
+- [accounts.csv](accounts.csv) — Bank account dataset
+- [transactions.csv](transactions.csv) — Transaction dataset
+- [dashboard.png](dashboard.png) — Dashboard preview
 
 ## Disclaimer
 
